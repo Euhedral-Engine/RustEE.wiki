@@ -35,7 +35,10 @@
 
 </details>
 
-### [Optimizing](Optimizing)
+<details>
+<summary><b>Optimizing Performance</b></summary>
+
+- [Overview](Optimizing)
 - [Locality & Sharding](Optimizing-Locality-And-Sharding)
 - [Batching & HOL](Optimizing-Batching-And-Hol-Blocking)
 - [Zero Allocation](Optimizing-Zero-Allocation-Steady-State)
@@ -44,7 +47,12 @@
 - [Idling & Power](Optimizing-Idling-And-Power)
 - [Metrics & Builds](Optimizing-Observability-And-Builds)
 
-### [Internals](Internals)
+</details>
+
+<details>
+<summary><b>Internals</b></summary>
+
+- [Overview](Internals)
 
 <details>
 <summary><b>Architecture</b></summary>
@@ -89,5 +97,7 @@
 - [net](Internals-Crates-Euhedral-Net)
 - [gpu](Internals-Crates-Euhedral-Gpu)
 - [benchmarks](Internals-Crates-Euhedral-Benchmarks)
+
+</details>
 
 </details>
