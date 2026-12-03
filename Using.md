@@ -10,7 +10,7 @@ For full type and method signatures, run `mise exec -- cargo doc --no-deps --wor
 
 | Guide | Scope |
 |---|---|
-| [`Using-End-To-End-Wiring`](Using-End-To-End-Wiring) | Complete startup-to-shutdown skeleton connecting `ControlPlaneLattice`, `AsyncIo`, `Completions`, `Lake`, `StageGraph`, and `EuhedralHttpServer`. |
+| [`Using-End-To-End-Wiring`](Using-End-To-End-Wiring) | Complete startup-to-shutdown skeleton connecting `ControlPlaneLattice`, `AsyncIo`, `Completions`, `StageGraph`, and `EuhedralHttpServer`. |
 | [`Using-Execution-Model`](Using-Execution-Model) | Runtime guarantees vs. caller responsibilities, the eight core invariants, synchronization-free building blocks, and routing-key hashing (`euhedral-hashing`). |
 | [`Using-Frames-And-Lattice`](Using-Frames-And-Lattice) | `Frame` lifecycle, ordered vs. unordered routing, `FrameManager` pooling, stock ingest sinks, custom `LatticeSource` authoring (`SourceCell`, `KeySlot`), and `ControlPlaneLattice` lifecycle. |
 | [`Using-Dataflow`](Using-Dataflow) | Non-blocking dataflow (`euhedral-graph`): `Completions`, `Sequencer`, atomic fan-in, `Lake` admission, `LaneSource` device queues, and per-quantum `StageGraph` DAGs. |
