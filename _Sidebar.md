@@ -10,7 +10,7 @@
 
 - [Overview](Using-Dataflow)
 - [Completions & Sequencing](Using-Dataflow-Completions-And-Sequencing)
-- [Lakes & Lanes](Using-Dataflow-Lakes-And-Lanes)
+- [Device Lanes](Using-Dataflow-Device-Lanes)
 - [Stage Graphs](Using-Dataflow-Stage-Graphs)
 - [Work Pool](Using-Dataflow-Work-Pool)
 
