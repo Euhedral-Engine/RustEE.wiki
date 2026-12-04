@@ -18,3 +18,4 @@ Every asynchronous step returns at once. Downstream work starts on one of two ev
 | [`Using-Dataflow-Completions-And-Sequencing`](Using-Dataflow-Completions-And-Sequencing) | `Completions` (`after_marker`, `at` timers, `Ready`, `Pending`, `after_retired`, chain ordering, `LanePool` teardown order), `Sequencer` in-order conclusion, and lock-free atomic fan-in. |
 | [`Using-Dataflow-Lakes-And-Lanes`](Using-Dataflow-Lakes-And-Lanes) | `Lake` work-unit admission (`UnitGuard`) and `LanePool` / `LaneSource` / `LaneWork` device timelines. |
 | [`Using-Dataflow-Stage-Graphs`](Using-Dataflow-Stage-Graphs) | `StageGraph<Q, L>` specs, edges, `QuantumRef`, gates, retries, retirement and shutdown order. |
+| [`Using-Dataflow-Work-Pool`](Using-Dataflow-Work-Pool) | `WorkPool`: partitions, waiting frames, readiness callback, thread-safe offers and close. |
