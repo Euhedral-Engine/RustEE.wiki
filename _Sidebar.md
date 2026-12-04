@@ -9,10 +9,10 @@
 <summary><b>Dataflow</b></summary>
 
 - [Overview](Using-Dataflow)
-- [Completions & Sequencing](Using-Dataflow-Completions-And-Sequencing)
+- [Work Pool](Using-Dataflow-Work-Pool)
+- [Sequencing & Fan-In](Using-Dataflow-Sequencing)
 - [Device Lanes](Using-Dataflow-Device-Lanes)
 - [Stage Graphs](Using-Dataflow-Stage-Graphs)
-- [Work Pool](Using-Dataflow-Work-Pool)
 
 </details>
 
