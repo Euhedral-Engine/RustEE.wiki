@@ -7,5 +7,5 @@ RustEE maintains parity across Cargo and Bazel on Linux and Windows, enforces to
 | Page | Coverage |
 |---|---|
 | [Cargo, Bazel & CI](Internals-Build-And-Testing-Cargo-And-Bazel) | Toolchain pins (`toolchain_pin.rs`), `@euhedral_build//bazel-gen` (`bazel_gen.toml`), the three feature worlds, lockfile repinning (`cargo-bazel-lock.json`), `[package.metadata.bazel]`, Windows 260-character path budget, and CI workflow/PR rules. |
-| [Deterministic Testing, Loom & Miri](Internals-Build-And-Testing-Deterministic-Testing) | Sans-IO split-invariance testing, `StepClock`, `FakeDevice` / `FakeLanes` / `StageHarness`, `FakeGpu` / `FakeContext`, `FakePinnedHost`, `win::sim::SimSys`, counting-allocator zero-alloc proofs, Loom models, Miri shards, and GPU test skip rules. |
+| [Deterministic Testing, Loom & Miri](Internals-Build-And-Testing-Deterministic-Testing) | Sans-IO split-invariance testing, `StepClock`, `FakeTimeline` / `StageHarness`, `FakeGpu` / `FakeContext`, `FakePinnedHost`, `win::sim::SimSys`, counting-allocator zero-alloc proofs, Loom models, Miri shards, and GPU test skip rules. |
 | [Benchmarks & Profiling](Internals-Build-And-Testing-Benchmarks-And-Profiling) | Running `high_contention_throughput`, `push_path`, and `idle_polls`, core isolation, release LTO/`panic = "unwind"` invariants, target-CPU flags, PGO, and `llvm-bolt` post-link optimization. |

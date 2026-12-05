@@ -11,7 +11,7 @@
 - [Overview](Using-Dataflow)
 - [Work Pool](Using-Dataflow-Work-Pool)
 - [Sequencing & Fan-In](Using-Dataflow-Sequencing)
-- [Device Lanes](Using-Dataflow-Device-Lanes)
+- [Lanes](Using-Dataflow-Lanes)
 - [Stage Graphs](Using-Dataflow-Stage-Graphs)
 
 </details>
