@@ -1,6 +1,6 @@
-# `euhedral-benchmarks` (Layer 7)
+# `euhedral-benchmarks` (Layer 8)
 
-[`euhedral-benchmarks`](https://github.com/Euhedral-Engine/RustEE/blob/main/euhedral-benchmarks/src/lib.rs) sits at Layer 7 (`publish = false`), depending on `euhedral-core`, `euhedral-data-structures`, and `euhedral-hardware-utils`. Nothing in the workspace depends on it. It implements the end-to-end control-plane benchmarks and their smoke tests ([`tests/smoke.rs`](https://github.com/Euhedral-Engine/RustEE/blob/main/euhedral-benchmarks/tests/smoke.rs)). For build flags, release LTO invariants, target-CPU tuning, and the full PGO + `llvm-bolt` shell recipes, see [Benchmarks & Profiling](Internals-Build-And-Testing-Benchmarks-And-Profiling); for runtime telemetry and workload profiling, see [`Optimizing-Observability-And-Builds`](Optimizing-Observability-And-Builds).
+[`euhedral-benchmarks`](https://github.com/Euhedral-Engine/RustEE/blob/main/euhedral-benchmarks/src/lib.rs) sits at Layer 8 (`publish = false`), depending on `euhedral-core`, `euhedral-data-structures`, and `euhedral-hardware-utils`. Nothing in the workspace depends on it. It implements the end-to-end control-plane benchmarks and their smoke tests ([`tests/smoke.rs`](https://github.com/Euhedral-Engine/RustEE/blob/main/euhedral-benchmarks/tests/smoke.rs)). For build flags, release LTO invariants, target-CPU tuning, and the full PGO + `llvm-bolt` shell recipes, see [Benchmarks & Profiling](Internals-Build-And-Testing-Benchmarks-And-Profiling); for runtime telemetry and workload profiling, see [`Optimizing-Observability-And-Builds`](Optimizing-Observability-And-Builds).
 
 ## Module & Binary Layout
 
